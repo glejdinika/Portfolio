@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Project preview placeholder</title>
+  <desc id="desc">A clean abstract gradient card used as a placeholder image.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="55%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)" />
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.2">
+    <circle cx="1020" cy="110" r="140" />
+    <circle cx="170" cy="580" r="120" />
+  </g>
+  <rect x="120" y="150" width="960" height="420" rx="22" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.3" />
+  <rect x="180" y="230" width="460" height="28" rx="14" fill="#ffffff" fill-opacity="0.82" />
+  <rect x="180" y="280" width="780" height="18" rx="9" fill="#ffffff" fill-opacity="0.55" />
+  <rect x="180" y="320" width="720" height="18" rx="9" fill="#ffffff" fill-opacity="0.42" />
+  <g fill="#ffffff" fill-opacity="0.75">
+    <rect x="180" y="395" width="120" height="36" rx="18" />
+    <rect x="316" y="395" width="120" height="36" rx="18" />
+    <rect x="452" y="395" width="120" height="36" rx="18" />
+  </g>
+</svg>
